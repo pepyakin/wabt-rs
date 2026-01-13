@@ -1,6 +1,6 @@
-#include "src/wast-lexer.h"
-#include "src/wast-parser.h"
-#include "src/resolve-names.h"
+#include "include/wabt/wast-lexer.h"
+#include "include/wabt/wast-parser.h"
+#include "include/wabt/resolve-names.h"
 
 extern "C" {
 
