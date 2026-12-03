@@ -16,4 +16,8 @@ wabt::Result::Enum wabt_resolve_names_module(
   return ResolveNamesModule(module, errors);
 }
 
+void wabt_destroy_script(wabt::Script* script) {
+  delete script;
+}
+
 }

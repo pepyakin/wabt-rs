@@ -724,6 +724,14 @@ impl Script {
     }
 }
 
+impl Drop for Script {
+    fn drop(&mut self) {
+        unsafe {
+            ffi::wabt_destroy_script(self.raw_script);
+        }
+    }
+}
+
 /// WebAssembly module.
 pub struct Module {
     raw_module: *mut ffi::WasmModule,
