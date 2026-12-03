@@ -147,6 +147,8 @@ extern "C" {
         write_debug_name: c_int,
     ) -> *mut WabtWriteScriptResult;
 
+    pub fn wabt_destroy_script(script: *mut Script);
+
     pub fn wabt_read_binary(
         data: *const u8,
         size: usize,
